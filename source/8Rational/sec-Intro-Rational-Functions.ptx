@@ -1,4 +1,3 @@
-<?xml version="1.0" encoding="UTF-8"?>
 <section xml:id="sec-introduction-to-rational-functions" xmlns:xml="http://www.w3.org/XML/1998/namespace">
   <title>Introduction to Rational Functions</title>
 
@@ -151,7 +150,7 @@
       </solution>
     </example>
 
-    <!-- Figure: Graphs of A(w)=6/(w+6) and B(L)=L/(L+6). Show that one approaches 0 and the other approaches 1 as the input increases. -->
+    <!-- Figure: Graphs of A(w)=6/(w+6) and B(L)=L/(L+6). Show that one approaches 0 and the other approaches 1 as the input increases. 
      <figure xml:id="Horiz-Asymp-figure">
      <image width="60%">
     <prefigure xmlns="https://prefigure.org" label="Horiz-Asymp-prefigure">
@@ -230,7 +229,7 @@
 </prefigure> 
  </image>
 </figure>
-
+-->
 
     <p>These examples introduce an important theme that will continue throughout the chapter: rational functions often level off and approach constant values. Those values are closely related to horizontal asymptotes, which will be studied in later sections.</p>
   </subsection>

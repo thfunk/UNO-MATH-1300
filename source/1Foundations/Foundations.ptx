@@ -1,10 +1,10 @@
-<?xml version="1.0" encoding="UTF-8"?>
-
 <chapter xml:id="Foundations" xmlns:xi="http://www.w3.org/2001/XInclude">
   <title>LO1: Foundations</title>
 
   <introduction>
-    <p> Text before the first section. </p>
+    <p> In this chapter, we will explore the fundamental concepts of functions, including their definitions, evaluations, domains, and ranges. We will also examine how functions can be increasing or decreasing over certain intervals. </p>
+    <p>Learning Objectives: </p>
+    <p>"I can analyze functions given in symbolic, tabular, or graphical form." </p>
   </introduction>
 
   <!-- include sections -->
