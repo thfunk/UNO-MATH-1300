@@ -1,9 +1,8 @@
-<?xml version="1.0" encoding="UTF-8"?>
 <section xml:id="sec-domain-and-range" xmlns:xml="http://www.w3.org/XML/1998/namespace">
   <title>Domain and Range</title>
 
   <introduction>
-    <p>Every function connects inputs with outputs. In this section, we will define <b>domain</b> and <b>range</b>, translate between interval notation and inequality notation, and determine domain and range from graphs. All functions have a domain and a range, but our focus will be on identifying them for graphs represented in the coordinate plane (graphically).</p>
+    <p>Every function connects inputs with outputs. In this section, we will define <b>domain</b> and <b>range</b>, translate between interval notation and inequality notation, and determine domain and range from graphs. All functions have a domain and a range, but our focus will be on identifying them for functions represented in the coordinate plane (graphically).</p>
   </introduction>
 
   <subsection xml:id="subsec-domain-range-definitions">
@@ -33,6 +32,7 @@
     <remark>
       <p>When a function is written as <m>y=f(x)</m>, the domain contains the possible <m>x</m>-values and the range contains the resulting <m>y</m>-values.</p>
     </remark>
+
   </subsection>
 
   <subsection xml:id="subsec-interval-and-inequality-notation">
@@ -136,6 +136,66 @@
       </ul>
     </important>
 
+
+    <p>
+      The graphs below are to illustrate how one can determine the domain and range of a function from its graph. The first graph shows a function with a finite domain and range, while the second graph shows the same function with the domain and range highlighted. 
+    </p>
+
+<sidebyside widths="48% 48%"> 
+<figure xml:id="Domain-Range-Explained-figure1">
+     <image width="40%">
+    <prefigure xmlns="https://prefigure.org" label="Domain-Range-Explained-prefigure1">
+        <title>Function with Finite Domain and Range</title>
+        <description>Graph showing a function.</description>
+     <diagram dimensions="(300,300)" margins="5">
+  <definition>f(x)=-.5*(x+2)^2+3</definition>
+  <coordinates bbox="(-4,-6,4,4)">
+    <grid-axes xlabel="x" ylabel="y"/>
+    <graph at="graph" function="f" domain="(-2,2)"/>
+    <point p="(-2,3)" fill="white" stroke="blue"/>
+    <point p="(2,-5)" fill="blue" stroke="blue"/>
+  </coordinates>
+</diagram>
+</prefigure> 
+ </image>
+</figure>
+
+<figure xml:id="Domain-Range-Explained-figure2">
+     <image width="40%">
+    <caption>This is a Function</caption>
+    <prefigure xmlns="https://prefigure.org" label="Domain-Range-Explained-prefigure2">
+        <title>Finite Domain and Range Shown</title>
+        <description>Graph of a function showing the relationship between domain and range</description>
+<diagram dimensions="(300,300)" margins="5">
+  <definition>f(x)=-.5*(x+2)^2+3</definition>
+  <coordinates bbox="(-4,-6,4,4)">
+    <grid-axes xlabel="x" ylabel="y"/>
+    <graph at="graph" function="f" domain="(-2,2)"/>
+    <point p="(-2,3)" fill="white" stroke="blue"/>
+    <point p="(2,-5)" fill="blue" stroke="blue"/>
+    <line endpoints="((-2,0),(2,0))" stroke="red" thickness="4"/>
+    <point p="(-2,0)" fill="white" stroke="red" size="6"/>
+    <point p="(2,0)" fill="red" stroke="red" size="6"/>
+    <line endpoints="((0,3),(0,-5))" stroke="green" thickness="4"/>
+    <point p="(0,3)" fill="white" stroke="green" size="6"/>
+    <point p="(0,-5)" fill="green" stroke="green" size="6"/>
+  </coordinates>
+</diagram>
+</prefigure> 
+ </image>
+</figure>
+</sidebyside>
+
+<p>
+  One way to visualize the domain and range is to picture the graph flatted up against each axis as shown in <xref ref="Domain-Range-Explained-figure2"/>. The red line along the x-axis shows the domain, while the green line along the y-axis shows the range. The endpoints of each line correspond to the endpoints of the graph.
+</p>
+<p>
+  Domain: <m>(-2,2]</m> or <m>-2\lt x\le 2</m>
+</p>
+<p>
+  Range: <m>[-5,3)</m> or <m>-5\le y\lt 3</m>
+</p>
+
     <example xml:id="ex-bounded-domain-range-graph">
       <title>A Graph with Two Finite Endpoints</title>
       <statement>
@@ -150,8 +210,6 @@
       <diagram dimensions="(300,300)" margins="5">
       <coordinates bbox="(-6,-1,5,8)">
         <grid-axes xlabel="x" ylabel="y"/>
-        <graph at="graph" function="f"/>
-        <tangent-line at="tangent" function="f" point="a"/>
         <path start="(-5,1)" stroke="blue">
                 <cubic-bezier controls="((-4,4),(-3,7),(-1,7))"/>
                 <cubic-bezier controls="((1,7),(3,5),(4,3))"/>
@@ -274,6 +332,7 @@
   <remark>
     <p>A domain or range going to infinity can look different depending on the graph. In some cases, arrows indicate the direction of the graph, while in others, the graph may simply extend to the edge of the viewing window. In either case, we assume the graph continues in that direction indefinitely.</p>
   </remark>
+
 
   <subsection xml:id="subsec-Domain-Range-Video">
       <title>Video Lesson</title>
@@ -559,10 +618,6 @@
 
 </exercise>
    
-   
-   
-
       </subsection>
-
 </section>
 
