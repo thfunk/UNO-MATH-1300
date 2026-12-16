@@ -349,7 +349,7 @@ var ptx_lunr_docs = [
   "type": "Section",
   "number": "1.3",
   "title": "Domain and Range",
-  "body": " Domain and Range   Every function connects inputs with outputs. In this section, we will define domain and range , translate between interval notation and inequality notation, and determine domain and range from graphs. All functions have a domain and a range, but our focus will be on identifying them for graphs represented in the coordinate plane (graphically).    Domain and Range as Sets of Values   Domain  The domain of a function is the set of all input values for which the function is defined.    Range  The range of a function is the set of all output values produced by the function.    Interpreting Domain and Range in Context   Let represent the charge level of a phone battery, as a percent, minutes after it is connected to a charger. Describe the meaning of the domain and range and give reasonable bounds for each.    The input is time in minutes, so the domain is the set of possible charging times. A reasonable bound for the domain would be , assuming the battery is charged for up to one hour.  The output is the battery's charge level as a percent, so the range is the set of possible charge levels produced during those times. A reasonable bound for the range would be , representing a fully discharged to fully charged battery.     When a function is written as , the domain contains the possible -values and the range contains the resulting -values.     Interval Notation and Inequality Notation  An interval describes all real numbers between two boundary values. We can describe the same interval using either interval notation or inequality notation.  Use a square bracket when a finite endpoint is included. Use a parenthesis when an endpoint is not included.   Endpoint Notation   Endpoint condition Interval symbol Inequality symbol  Endpoint is included Square bracket; [ or ] or  Endpoint is not included Parenthesis; ( or ) or     From Interval Notation to Inequality Notation   Write using inequality notation.    The parenthesis at means that is not included. The square bracket at means that is included.      From Inequality Notation to Interval Notation   Write using interval notation.    The value is included, so use a square bracket. The value is not included, so use a parenthesis.      Neither Endpoint Included   Write using inequality notation.    Both endpoints use parentheses, so neither endpoint is included.      Both Endpoints Included   Write using interval notation.    Both endpoints are included, so use a square bracket at each end.     The symbols and indicate that an interval continues without bound. Infinity is not a number or an endpoint that can be included, so it always appears next to a parenthesis.    Write using inequality notation.    The interval begins at , includes , and continues to the right without bound.       Write using interval notation.    The values continue to the left without bound, and is not included.      By convention, we do not write inequalities such as as part of a compound inequality. Instead, write only the finite restriction, such as .     Finding Domain and Range from a Graph  To find the domain of a graph, look from left to right and identify every input value used by the graph. To find the range, look from bottom to top and identify every output value used by the graph.    Domain: read the graph from left to right.  Range: read the graph from bottom to top.  A closed point, , includes its coordinate and corresponds to a square bracket or a non-strict inequality.  An open point, , excludes its coordinate and corresponds to a parenthesis or a strict inequality.     A Graph with Two Finite Endpoints   Use the graph described to determine the domain and range. Express each answer using interval notation and inequality notation.     Bounded Domain and Range                      The graph begins at the included input and ends at the excluded input .  Domain in interval notation:   Domain in inequality notation:   The smallest output is and the largest output is . Both output values occur on the graph.  Range in interval notation:   Range in inequality notation:      An open endpoint affects the domain through its -coordinate and the range through its -coordinate. However, an excluded endpoint does not automatically exclude that output from the range. The same output may occur at another included point on the graph.    Every point along a curve should be thought of as a filled in point. The graph is made up of infinitely many of these filled in points making the curve. In example , the graph extends up to . Even though there is not a filled in point at , the range includes .    A Graph That Continues Without Bound   Use the graph to determine the domain and range. Express each answer using interval notation and inequality notation.     Bounded Domain and Range                   The smallest input is , and it is included. The graph continues to the right without bound.  Domain in interval notation:   Domain in inequality notation:   The smallest output is , and it is included. The graph continues upward without bound.  Range in interval notation:   Range in inequality notation:      All Real Inputs with Bounded Outputs   Use the graph described above to determine the domain and range. Express each answer using interval notation and inequality notation.     Wave with Bounded Range  A sine curve extends indefinitely in both horizontal directions. Its lowest output is negative 3 and its highest output is 2, and both values are attained.   f(x)=(5\/2)*sin(x)-(1\/2)            The graph continues indefinitely to both the left and the right, so every real number is an input.  Domain in interval notation:   Domain in inequality notation:  , or equivalently, is any real number.  The lowest output is and the highest output is . Both values occur on the graph.  Range in interval notation:   Range in inequality notation:       A domain or range going to infinity can look different depending on the graph. In some cases, arrows indicate the direction of the graph, while in others, the graph may simply extend to the edge of the viewing window. In either case, we assume the graph continues in that direction indefinitely.    Video Lesson      Graded Exercises    The domain is the set of all     inputs to a function.    outputs of a function.    ordered pairs of a function.    maximum values of a function.       The range is the set of all     inputs to a function.    outputs of a function.    ordered pairs of a function.    independent values of a function.       The inequality is represented by the interval                    Use the graph of the function to answer the questions. If no endpoint is shown, assume that the graph continues on forever. Use infty for in your answers.     Bounded Domain and Range   f(x)=.25*x^3+1            The domain of the function is .  The range of the function is .        \\[-2,\\s*2\\)   Correct! The graph begins at with a closed point, so is included. The graph ends at with an open point, so is not included.      .*   Not quite. Look at the endpoints of the graph. The point at is closed, while the point at is open.         \\[-1,\\s*3\\)   Correct! The graph reaches at a closed point, so is included. The graph approaches at an open point, so is not included.      .*   Not quite. The lowest output is and is included, while the graph has an open point at .         Use the graph of the function to answer the questions. If no endpoint is shown, assume that the graph continues on forever. Use infty for in your answers.     Bounded Domain and Range   f(x)=-.25*x^3+1           The domain of the function is .  The range of the function is .        \\(-2,\\s*infty\\)   Correct! The graph begins at with an open point, so is not included. The graph continues to the right without bound, so is not included.      .*   Not quite. Look at the endpoints of the graph. The point at is open, while there is no endpoint on the right.         \\[-infty,\\s*3\\)   Correct! The graph reaches at an open point, so is not included. The graph continues downward without bound, so is not included.      .*   Not quite. The lowest output is and is not included, while the graph has an open point at .        "
+  "body": " Domain and Range   Every function connects inputs with outputs. In this section, we will define domain and range , translate between interval notation and inequality notation, and determine domain and range from graphs. All functions have a domain and a range, but our focus will be on identifying them for functions represented in the coordinate plane (graphically).    Domain and Range as Sets of Values   Domain  The domain of a function is the set of all input values for which the function is defined.    Range  The range of a function is the set of all output values produced by the function.    Interpreting Domain and Range in Context   Let represent the charge level of a phone battery, as a percent, minutes after it is connected to a charger. Describe the meaning of the domain and range and give reasonable bounds for each.    The input is time in minutes, so the domain is the set of possible charging times. A reasonable bound for the domain would be , assuming the battery is charged for up to one hour.  The output is the battery's charge level as a percent, so the range is the set of possible charge levels produced during those times. A reasonable bound for the range would be , representing a fully discharged to fully charged battery.     When a function is written as , the domain contains the possible -values and the range contains the resulting -values.     Interval Notation and Inequality Notation  An interval describes all real numbers between two boundary values. We can describe the same interval using either interval notation or inequality notation.  Use a square bracket when a finite endpoint is included. Use a parenthesis when an endpoint is not included.   Endpoint Notation   Endpoint condition Interval symbol Inequality symbol  Endpoint is included Square bracket; [ or ] or  Endpoint is not included Parenthesis; ( or ) or     From Interval Notation to Inequality Notation   Write using inequality notation.    The parenthesis at means that is not included. The square bracket at means that is included.      From Inequality Notation to Interval Notation   Write using interval notation.    The value is included, so use a square bracket. The value is not included, so use a parenthesis.      Neither Endpoint Included   Write using inequality notation.    Both endpoints use parentheses, so neither endpoint is included.      Both Endpoints Included   Write using interval notation.    Both endpoints are included, so use a square bracket at each end.     The symbols and indicate that an interval continues without bound. Infinity is not a number or an endpoint that can be included, so it always appears next to a parenthesis.    Write using inequality notation.    The interval begins at , includes , and continues to the right without bound.       Write using interval notation.    The values continue to the left without bound, and is not included.      By convention, we do not write inequalities such as as part of a compound inequality. Instead, write only the finite restriction, such as .     Finding Domain and Range from a Graph  To find the domain of a graph, look from left to right and identify every input value used by the graph. To find the range, look from bottom to top and identify every output value used by the graph.    Domain: read the graph from left to right.  Range: read the graph from bottom to top.  A closed point, , includes its coordinate and corresponds to a square bracket or a non-strict inequality.  An open point, , excludes its coordinate and corresponds to a parenthesis or a strict inequality.    The graphs below are to illustrate how one can determine the domain and range of a function from its graph. The first graph shows a function with a finite domain and range, while the second graph shows the same function with the domain and range highlighted.      Function with Finite Domain and Range  Graph showing a function.   f(x)=-.5*(x+2)^2+3              This is a Function   Finite Domain and Range Shown  Graph of a function showing the relationship between domain and range   f(x)=-.5*(x+2)^2+3                   One way to visualize the domain and range is to picture the graph flatted up against each axis as shown in . The red line along the x-axis shows the domain, while the green line along the y-axis shows the range. The endpoints of each line correspond to the endpoints of the graph.  Domain: or   Range: or    A Graph with Two Finite Endpoints   Use the graph described to determine the domain and range. Express each answer using interval notation and inequality notation.     Bounded Domain and Range                    The graph begins at the included input and ends at the excluded input .  Domain in interval notation:   Domain in inequality notation:   The smallest output is and the largest output is . Both output values occur on the graph.  Range in interval notation:   Range in inequality notation:      An open endpoint affects the domain through its -coordinate and the range through its -coordinate. However, an excluded endpoint does not automatically exclude that output from the range. The same output may occur at another included point on the graph.    Every point along a curve should be thought of as a filled in point. The graph is made up of infinitely many of these filled in points making the curve. In example , the graph extends up to . Even though there is not a filled in point at , the range includes .    A Graph That Continues Without Bound   Use the graph to determine the domain and range. Express each answer using interval notation and inequality notation.     Bounded Domain and Range                   The smallest input is , and it is included. The graph continues to the right without bound.  Domain in interval notation:   Domain in inequality notation:   The smallest output is , and it is included. The graph continues upward without bound.  Range in interval notation:   Range in inequality notation:      All Real Inputs with Bounded Outputs   Use the graph described above to determine the domain and range. Express each answer using interval notation and inequality notation.     Wave with Bounded Range  A sine curve extends indefinitely in both horizontal directions. Its lowest output is negative 3 and its highest output is 2, and both values are attained.   f(x)=(5\/2)*sin(x)-(1\/2)            The graph continues indefinitely to both the left and the right, so every real number is an input.  Domain in interval notation:   Domain in inequality notation:  , or equivalently, is any real number.  The lowest output is and the highest output is . Both values occur on the graph.  Range in interval notation:   Range in inequality notation:       A domain or range going to infinity can look different depending on the graph. In some cases, arrows indicate the direction of the graph, while in others, the graph may simply extend to the edge of the viewing window. In either case, we assume the graph continues in that direction indefinitely.    Video Lesson      Graded Exercises    The domain is the set of all     inputs to a function.    outputs of a function.    ordered pairs of a function.    maximum values of a function.       The range is the set of all     inputs to a function.    outputs of a function.    ordered pairs of a function.    independent values of a function.       The inequality is represented by the interval                    Use the graph of the function to answer the questions. If no endpoint is shown, assume that the graph continues on forever. Enter infty for when using interval notation.     Bounded Domain and Range   f(x)=.25*x^3+1            The domain of the function is .  The range of the function is .        \\[-2,\\s*2\\)   Correct! The graph begins at with a closed point, so is included. The graph ends at with an open point, so is not included.      .*   Not quite. Look at the endpoints of the graph. The point at is closed, while the point at is open.         \\[-1,\\s*3\\)   Correct! The graph reaches at a closed point, so is included. The graph approaches at an open point, so is not included.      .*   Not quite. The lowest output is and is included, while the graph has an open point at .         Use the graph of the function to answer the questions. If no endpoint is shown, assume that the graph continues on forever. Enter infty for when using interval notation.     Bounded Domain and Range   f(x)=-.25*x^3+1           The domain of the function is .  The range of the function is .        \\(-2,\\s*(?:infty|infinity|∞)\\)   Correct! The graph begins at with an open point, so is not included. The graph continues to the right without bound, so is not included.      .*   Not quite. Look at the endpoints of the graph. The point at is open, while there is no endpoint on the right.         \\(-(?:infty|infinity|∞),\\s*3\\)   Correct! The graph reaches at an open point, so is not included. The graph continues downward without bound, so is not included.      .*   Not quite. The lowest output is and is not included, while the graph has an open point at .        "
 },
 {
   "id": "def-domain",
@@ -460,29 +460,47 @@ var ptx_lunr_docs = [
   "body": " By convention, we do not write inequalities such as as part of a compound inequality. Instead, write only the finite restriction, such as .  "
 },
 {
+  "id": "Domain-Range-Explained-figure1",
+  "level": "2",
+  "url": "sec-domain-and-range.html#Domain-Range-Explained-figure1",
+  "type": "Figure",
+  "number": "1.3.13",
+  "title": "",
+  "body": "   Function with Finite Domain and Range  Graph showing a function.   f(x)=-.5*(x+2)^2+3           "
+},
+{
+  "id": "Domain-Range-Explained-figure2",
+  "level": "2",
+  "url": "sec-domain-and-range.html#Domain-Range-Explained-figure2",
+  "type": "Figure",
+  "number": "1.3.14",
+  "title": "",
+  "body": "  This is a Function   Finite Domain and Range Shown  Graph of a function showing the relationship between domain and range   f(x)=-.5*(x+2)^2+3                 "
+},
+{
   "id": "ex-bounded-domain-range-graph",
   "level": "2",
   "url": "sec-domain-and-range.html#ex-bounded-domain-range-graph",
   "type": "Example",
-  "number": "1.3.13",
+  "number": "1.3.15",
   "title": "A Graph with Two Finite Endpoints.",
-  "body": " A Graph with Two Finite Endpoints   Use the graph described to determine the domain and range. Express each answer using interval notation and inequality notation.     Bounded Domain and Range                      The graph begins at the included input and ends at the excluded input .  Domain in interval notation:   Domain in inequality notation:   The smallest output is and the largest output is . Both output values occur on the graph.  Range in interval notation:   Range in inequality notation:    "
+  "body": " A Graph with Two Finite Endpoints   Use the graph described to determine the domain and range. Express each answer using interval notation and inequality notation.     Bounded Domain and Range                    The graph begins at the included input and ends at the excluded input .  Domain in interval notation:   Domain in inequality notation:   The smallest output is and the largest output is . Both output values occur on the graph.  Range in interval notation:   Range in inequality notation:    "
 },
 {
-  "id": "subsec-domain-range-from-graphs-5",
+  "id": "subsec-domain-range-from-graphs-10",
   "level": "2",
-  "url": "sec-domain-and-range.html#subsec-domain-range-from-graphs-5",
+  "url": "sec-domain-and-range.html#subsec-domain-range-from-graphs-10",
   "type": "Remark",
-  "number": "1.3.15",
+  "number": "1.3.17",
   "title": "",
   "body": " An open endpoint affects the domain through its -coordinate and the range through its -coordinate. However, an excluded endpoint does not automatically exclude that output from the range. The same output may occur at another included point on the graph.  "
 },
 {
-  "id": "subsec-domain-range-from-graphs-6",
+  "id": "subsec-domain-range-from-graphs-11",
   "level": "2",
-  "url": "sec-domain-and-range.html#subsec-domain-range-from-graphs-6",
+  "url": "sec-domain-and-range.html#subsec-domain-range-from-graphs-11",
   "type": "Remark",
-  "number": "1.3.16",
+  "number": "1.3.18",
   "title": "",
   "body": " Every point along a curve should be thought of as a filled in point. The graph is made up of infinitely many of these filled in points making the curve. In example , the graph extends up to . Even though there is not a filled in point at , the range includes .  "
 },
@@ -491,7 +509,7 @@ var ptx_lunr_docs = [
   "level": "2",
   "url": "sec-domain-and-range.html#ex-unbounded-domain-range-graph",
   "type": "Example",
-  "number": "1.3.17",
+  "number": "1.3.19",
   "title": "A Graph That Continues Without Bound.",
   "body": " A Graph That Continues Without Bound   Use the graph to determine the domain and range. Express each answer using interval notation and inequality notation.     Bounded Domain and Range                   The smallest input is , and it is included. The graph continues to the right without bound.  Domain in interval notation:   Domain in inequality notation:   The smallest output is , and it is included. The graph continues upward without bound.  Range in interval notation:   Range in inequality notation:    "
 },
@@ -500,7 +518,7 @@ var ptx_lunr_docs = [
   "level": "2",
   "url": "sec-domain-and-range.html#ex-all-real-domain-bounded-range",
   "type": "Example",
-  "number": "1.3.19",
+  "number": "1.3.21",
   "title": "All Real Inputs with Bounded Outputs.",
   "body": " All Real Inputs with Bounded Outputs   Use the graph described above to determine the domain and range. Express each answer using interval notation and inequality notation.     Wave with Bounded Range  A sine curve extends indefinitely in both horizontal directions. Its lowest output is negative 3 and its highest output is 2, and both values are attained.   f(x)=(5\/2)*sin(x)-(1\/2)            The graph continues indefinitely to both the left and the right, so every real number is an input.  Domain in interval notation:   Domain in inequality notation:  , or equivalently, is any real number.  The lowest output is and the highest output is . Both values occur on the graph.  Range in interval notation:   Range in inequality notation:    "
 },
@@ -509,7 +527,7 @@ var ptx_lunr_docs = [
   "level": "2",
   "url": "sec-domain-and-range.html#sec-domain-and-range-6",
   "type": "Remark",
-  "number": "1.3.21",
+  "number": "1.3.23",
   "title": "",
   "body": " A domain or range going to infinity can look different depending on the graph. In some cases, arrows indicate the direction of the graph, while in others, the graph may simply extend to the edge of the viewing window. In either case, we assume the graph continues in that direction indefinitely.  "
 },
@@ -518,7 +536,7 @@ var ptx_lunr_docs = [
   "level": "2",
   "url": "sec-domain-and-range.html#Domain-Range-exercise1",
   "type": "Checkpoint",
-  "number": "1.3.22",
+  "number": "1.3.24",
   "title": "",
   "body": "  The domain is the set of all     inputs to a function.    outputs of a function.    ordered pairs of a function.    maximum values of a function.    "
 },
@@ -527,7 +545,7 @@ var ptx_lunr_docs = [
   "level": "2",
   "url": "sec-domain-and-range.html#Domain-Range-exercise2",
   "type": "Checkpoint",
-  "number": "1.3.23",
+  "number": "1.3.25",
   "title": "",
   "body": "  The range is the set of all     inputs to a function.    outputs of a function.    ordered pairs of a function.    independent values of a function.    "
 },
@@ -536,7 +554,7 @@ var ptx_lunr_docs = [
   "level": "2",
   "url": "sec-domain-and-range.html#Domain-Range-exercise3",
   "type": "Checkpoint",
-  "number": "1.3.24",
+  "number": "1.3.26",
   "title": "",
   "body": "  The inequality is represented by the interval                 "
 },
@@ -545,18 +563,18 @@ var ptx_lunr_docs = [
   "level": "2",
   "url": "sec-domain-and-range.html#Domain-Range-exercise4",
   "type": "Checkpoint",
-  "number": "1.3.25",
+  "number": "1.3.27",
   "title": "",
-  "body": "  Use the graph of the function to answer the questions. If no endpoint is shown, assume that the graph continues on forever. Use infty for in your answers.     Bounded Domain and Range   f(x)=.25*x^3+1            The domain of the function is .  The range of the function is .        \\[-2,\\s*2\\)   Correct! The graph begins at with a closed point, so is included. The graph ends at with an open point, so is not included.      .*   Not quite. Look at the endpoints of the graph. The point at is closed, while the point at is open.         \\[-1,\\s*3\\)   Correct! The graph reaches at a closed point, so is included. The graph approaches at an open point, so is not included.      .*   Not quite. The lowest output is and is included, while the graph has an open point at .      "
+  "body": "  Use the graph of the function to answer the questions. If no endpoint is shown, assume that the graph continues on forever. Enter infty for when using interval notation.     Bounded Domain and Range   f(x)=.25*x^3+1            The domain of the function is .  The range of the function is .        \\[-2,\\s*2\\)   Correct! The graph begins at with a closed point, so is included. The graph ends at with an open point, so is not included.      .*   Not quite. Look at the endpoints of the graph. The point at is closed, while the point at is open.         \\[-1,\\s*3\\)   Correct! The graph reaches at a closed point, so is included. The graph approaches at an open point, so is not included.      .*   Not quite. The lowest output is and is included, while the graph has an open point at .      "
 },
 {
   "id": "Domain-Range-exercise5",
   "level": "2",
   "url": "sec-domain-and-range.html#Domain-Range-exercise5",
   "type": "Checkpoint",
-  "number": "1.3.27",
+  "number": "1.3.29",
   "title": "",
-  "body": "  Use the graph of the function to answer the questions. If no endpoint is shown, assume that the graph continues on forever. Use infty for in your answers.     Bounded Domain and Range   f(x)=-.25*x^3+1           The domain of the function is .  The range of the function is .        \\(-2,\\s*infty\\)   Correct! The graph begins at with an open point, so is not included. The graph continues to the right without bound, so is not included.      .*   Not quite. Look at the endpoints of the graph. The point at is open, while there is no endpoint on the right.         \\[-infty,\\s*3\\)   Correct! The graph reaches at an open point, so is not included. The graph continues downward without bound, so is not included.      .*   Not quite. The lowest output is and is not included, while the graph has an open point at .      "
+  "body": "  Use the graph of the function to answer the questions. If no endpoint is shown, assume that the graph continues on forever. Enter infty for when using interval notation.     Bounded Domain and Range   f(x)=-.25*x^3+1           The domain of the function is .  The range of the function is .        \\(-2,\\s*(?:infty|infinity|∞)\\)   Correct! The graph begins at with an open point, so is not included. The graph continues to the right without bound, so is not included.      .*   Not quite. Look at the endpoints of the graph. The point at is open, while there is no endpoint on the right.         \\(-(?:infty|infinity|∞),\\s*3\\)   Correct! The graph reaches at an open point, so is not included. The graph continues downward without bound, so is not included.      .*   Not quite. The lowest output is and is not included, while the graph has an open point at .      "
 },
 {
   "id": "sec-increasing-and-decreasing",
@@ -565,7 +583,7 @@ var ptx_lunr_docs = [
   "type": "Section",
   "number": "1.4",
   "title": "Increasing and Decreasing Functions",
-  "body": " Increasing and Decreasing Functions   Functions can change in different ways as the input changes. One important question is whether the outputs get larger or smaller as we move from left to right across a graph.    Increasing Function  A function is increasing on an interval if the outputs become larger as the inputs become larger.    Decreasing Function  A function is decreasing on an interval if the outputs become smaller as the inputs become larger.    To determine whether a graph is increasing or decreasing, read the graph from left to right. If the graph rises, the function is increasing. If the graph falls, the function is decreasing.    Identifying Increasing and Decreasing Intervals from Graphs    A Function with One Turning Point   Determine the interval(s) on which the graph described above is increasing and decreasing.    The graph falls as we move toward x=3 from the left, so it is decreasing on .  The graph rises after x=3, so it is increasing on .      Multiple Increasing and Decreasing Intervals   Determine where the function is increasing and decreasing.    The graph rises until x=-2, decreases from x=-2 to x=4, and then rises again after x=4.  Increasing:  Decreasing:      Identifying Both Increasing and Decreasing Intervals   Use the graph described above to identify every interval on which the function is increasing and every interval on which the function is decreasing.    Read the graph from left to right. The graph rises until it reaches the local maximum at , so the function is increasing on .  The graph then falls from to the local minimum at , so the function is decreasing on .  After , the graph rises again, so the function is increasing on .  Combining the two increasing intervals gives:        Finding Decreasing Intervals   Identify all intervals on which the graph is decreasing.    The graph falls as x approaches 1, rises between x=1 and x=5, and falls again after x=5.  Decreasing:      Identifying Increasing and Decreasing Behavior from Tables  A table can also reveal whether a function is increasing or decreasing. Compare the outputs as the inputs increase.   An Increasing Function    Website Subscribers   Week 1 2 3 4  Subscribers 120 145 171 198    Is the function increasing or decreasing?    As the inputs increase from week 1 to week 4, every output increases. Therefore, the function is increasing.     A Decreasing Function    Fuel Remaining   Hours Driven 0 2 4 6  Gallons Remaining 14 11 8 5    Is the function increasing or decreasing?    As the inputs increase, the outputs continually decrease. Therefore, the function is decreasing.     Neither Increasing nor Decreasing    Output Values   x 1 2 3 4  f(x) 5 9 7 10    Is the function increasing or decreasing?    The outputs increase, then decrease, then increase again. The function is neither increasing nor decreasing on its entire domain.      Key Ideas    Read graphs from left to right.  If outputs get larger as inputs get larger, the function is increasing.  If outputs get smaller as inputs get larger, the function is decreasing.  Intervals of increase and decrease are usually written using interval notation.     "
+  "body": " Increasing and Decreasing Functions   Functions can change in different ways as the input changes. One important question is whether the outputs get larger or smaller as we move from left to right across a graph.    Increasing Function  A function is increasing on an interval if the outputs become larger as the inputs become larger.    Decreasing Function  A function is decreasing on an interval if the outputs become smaller as the inputs become larger.    To determine whether a graph is increasing or decreasing, read the graph from left to right. If the graph rises, the function is increasing. If the graph falls, the function is decreasing.    The intervals where a function is increasing or decreasing are intervals of a function's domain (input values). These intervals will always be open intervals. Never use closed brackets to represent these intervals.    Identifying Increasing and Decreasing Intervals from Graphs  Below is a graph of a function with one change in direction, and the graph on the right shows the same function with the domain highlighted to show the intervals of increase (green) and decrease (red).      Function With One Change In Direction  Graph showing a function.   f(x)=(x-1)^2-2             This is a Function   Finite Domain and Range Shown  Graph of a function showing the relationship between domain and range   f(x)=(x-1)^2-2                 Similar to finding the domain and range of a function, we can visualize the intervals where a function is increasing or decreasing by imagining the graph of the function squished up against the x-axis. Make note of the x-values where the function changes direction and endpoints of the function.  Decreasing (shown in red):  Increasing (shown in green):   One Change in Direction   Determine the interval(s) on which the graph described above is increasing and decreasing.   Absolute Value Function  Graph of the absolute value function    Absolute Value Function  Absolute Value Function   f(x)=abs(x-2)+3            The graph falls until it reaches the local minimum at and then rises indefinitely.  Decreasing:  Increasing:    If there are multiple intervals where the function is increasing or decreasing, we list them as a union of intervals. This is done by using the union symbol to combine the intervals.  For example, if a function is increasing on and on , we write:    Multiple Changes in Direction   Determine where the function is increasing and decreasing.   Function with Two Changes in Direction    Function with Two Changes in Direction  Find the intervals where the function is increasing and decreasing.   f(x)=.1*((1\/3)*x^3-x^2-8*x)+3            The graph rises until x=-2, decreases from x=-2 to x=4, and then rises again after x=4.  Increasing:  Decreasing:     Finding Decreasing Intervals   Identify all intervals on which the graph is decreasing.   Function with Two Changes in Direction    Function with Two Changes in Direction  Find the intervals where the function is decreasing.               The graph falls quickly as x approaches -3, continues falling between x=-3 and x=1, and then rises after x=1.  Decreasing:  Even though the function changes how fast it is falling at , it still continues to decrease. So, we do not split up the interval.     Identifying Both Increasing and Decreasing Intervals   Use the graph described above to identify every interval on which the function is increasing and every interval on which the function is decreasing.   Function with Two Changes in Direction    Function with Two Changes in Direction  Identify the intervals where the function is increasing and decreasing.                  Read the graph from left to right. The graph rises until it reaches the local maximum at , so the function is increasing on .  The graph then falls from to the local minimum at , so the function is decreasing on .  After , the graph rises again, so the function is increasing on .  Combining the two increasing intervals gives:    Note that the endpoints of the intervals are not included because the function is neither increasing nor decreasing at those points. We always use open intervals, parenthesis, when describing these intervals.      Identifying Increasing and Decreasing Behavior from Tables  A table can also reveal whether a function is increasing or decreasing. Compare the outputs as the inputs increase.   An Increasing Function    Website Subscribers   Week 1 2 3 4  Subscribers 120 145 171 198    Is the function increasing or decreasing?    As the inputs increase from week 1 to week 4, every output increases. Therefore, the function is increasing.     A Decreasing Function    Fuel Remaining   Hours Driven 0 2 4 6  Gallons Remaining 14 11 8 5    Is the function increasing or decreasing?    As the inputs increase, the outputs continually decrease. Therefore, the function is decreasing.     Neither Increasing nor Decreasing    Output Values   x 1 2 3 4  f(x) 5 9 7 10    Is the function increasing or decreasing?    The outputs increase, then decrease, then increase again. The function is neither increasing nor decreasing on its entire domain.     An Increasing Function with Jumbled Inputs    Website Subscribers    Week  3  1  4  2    Subscribers  171  120  198  145     Is the function increasing or decreasing?    First, arrange the inputs in increasing order.   Website Subscribers in Order    Week  1  2  3  4    Subscribers  120  145  171  198     As the inputs increase from week 1 to week 4, every output increases. Therefore, the function is increasing.      Video Lesson     Graded Exercises    The graph of the function is shown below. On what interval or intervals is increasing?     Graph of Quadratic Function   f(x)=-(x-1)^2+2                            The graph of the function is shown below. On what interval or intervals is decreasing?     Graph of Quadratic Function   f(x)=-(x-1)^2+2                            The graph of the function is shown below. On what interval or intervals is increasing?     Graph of Cubic Function   f(x)=.5*((1\/3)*x^3-4*x)                            The graph of the function is shown below. On what interval or intervals is decreasing?     Graph of Cubic Function   f(x)=.5*((1\/3)*x^3-4*x)                           "
 },
 {
   "id": "def-increasing-function",
@@ -595,47 +613,74 @@ var ptx_lunr_docs = [
   "body": " To determine whether a graph is increasing or decreasing, read the graph from left to right. If the graph rises, the function is increasing. If the graph falls, the function is decreasing.  "
 },
 {
+  "id": "sec-increasing-and-decreasing-6",
+  "level": "2",
+  "url": "sec-increasing-and-decreasing.html#sec-increasing-and-decreasing-6",
+  "type": "Remark",
+  "number": "1.4.4",
+  "title": "",
+  "body": " The intervals where a function is increasing or decreasing are intervals of a function's domain (input values). These intervals will always be open intervals. Never use closed brackets to represent these intervals.  "
+},
+{
+  "id": "Increasing-Decreasing-Explained-figure1",
+  "level": "2",
+  "url": "sec-increasing-and-decreasing.html#Increasing-Decreasing-Explained-figure1",
+  "type": "Figure",
+  "number": "1.4.5",
+  "title": "",
+  "body": "   Function With One Change In Direction  Graph showing a function.   f(x)=(x-1)^2-2          "
+},
+{
+  "id": "Increasing-Decreasing-Explained-figure2",
+  "level": "2",
+  "url": "sec-increasing-and-decreasing.html#Increasing-Decreasing-Explained-figure2",
+  "type": "Figure",
+  "number": "1.4.6",
+  "title": "",
+  "body": "  This is a Function   Finite Domain and Range Shown  Graph of a function showing the relationship between domain and range   f(x)=(x-1)^2-2               "
+},
+{
   "id": "ex-absolute-value-intervals",
   "level": "2",
   "url": "sec-increasing-and-decreasing.html#ex-absolute-value-intervals",
   "type": "Example",
-  "number": "1.4.4",
-  "title": "A Function with One Turning Point.",
-  "body": " A Function with One Turning Point   Determine the interval(s) on which the graph described above is increasing and decreasing.    The graph falls as we move toward x=3 from the left, so it is decreasing on .  The graph rises after x=3, so it is increasing on .   "
+  "number": "1.4.7",
+  "title": "One Change in Direction.",
+  "body": " One Change in Direction   Determine the interval(s) on which the graph described above is increasing and decreasing.   Absolute Value Function  Graph of the absolute value function    Absolute Value Function  Absolute Value Function   f(x)=abs(x-2)+3            The graph falls until it reaches the local minimum at and then rises indefinitely.  Decreasing:  Increasing:   "
 },
 {
   "id": "ex-two-turning-points",
   "level": "2",
   "url": "sec-increasing-and-decreasing.html#ex-two-turning-points",
   "type": "Example",
-  "number": "1.4.5",
-  "title": "Multiple Increasing and Decreasing Intervals.",
-  "body": " Multiple Increasing and Decreasing Intervals   Determine where the function is increasing and decreasing.    The graph rises until x=-2, decreases from x=-2 to x=4, and then rises again after x=4.  Increasing:  Decreasing:   "
-},
-{
-  "id": "ex-identify-both-inc-dec",
-  "level": "2",
-  "url": "sec-increasing-and-decreasing.html#ex-identify-both-inc-dec",
-  "type": "Example",
-  "number": "1.4.6",
-  "title": "Identifying Both Increasing and Decreasing Intervals.",
-  "body": " Identifying Both Increasing and Decreasing Intervals   Use the graph described above to identify every interval on which the function is increasing and every interval on which the function is decreasing.    Read the graph from left to right. The graph rises until it reaches the local maximum at , so the function is increasing on .  The graph then falls from to the local minimum at , so the function is decreasing on .  After , the graph rises again, so the function is increasing on .  Combining the two increasing intervals gives:     "
+  "number": "1.4.9",
+  "title": "Multiple Changes in Direction.",
+  "body": " Multiple Changes in Direction   Determine where the function is increasing and decreasing.   Function with Two Changes in Direction    Function with Two Changes in Direction  Find the intervals where the function is increasing and decreasing.   f(x)=.1*((1\/3)*x^3-x^2-8*x)+3            The graph rises until x=-2, decreases from x=-2 to x=4, and then rises again after x=4.  Increasing:  Decreasing:   "
 },
 {
   "id": "ex-find-decreasing-intervals",
   "level": "2",
   "url": "sec-increasing-and-decreasing.html#ex-find-decreasing-intervals",
   "type": "Example",
-  "number": "1.4.7",
+  "number": "1.4.11",
   "title": "Finding Decreasing Intervals.",
-  "body": " Finding Decreasing Intervals   Identify all intervals on which the graph is decreasing.    The graph falls as x approaches 1, rises between x=1 and x=5, and falls again after x=5.  Decreasing:   "
+  "body": " Finding Decreasing Intervals   Identify all intervals on which the graph is decreasing.   Function with Two Changes in Direction    Function with Two Changes in Direction  Find the intervals where the function is decreasing.               The graph falls quickly as x approaches -3, continues falling between x=-3 and x=1, and then rises after x=1.  Decreasing:  Even though the function changes how fast it is falling at , it still continues to decrease. So, we do not split up the interval.   "
+},
+{
+  "id": "ex-identify-both-inc-dec",
+  "level": "2",
+  "url": "sec-increasing-and-decreasing.html#ex-identify-both-inc-dec",
+  "type": "Example",
+  "number": "1.4.13",
+  "title": "Identifying Both Increasing and Decreasing Intervals.",
+  "body": " Identifying Both Increasing and Decreasing Intervals   Use the graph described above to identify every interval on which the function is increasing and every interval on which the function is decreasing.   Function with Two Changes in Direction    Function with Two Changes in Direction  Identify the intervals where the function is increasing and decreasing.                  Read the graph from left to right. The graph rises until it reaches the local maximum at , so the function is increasing on .  The graph then falls from to the local minimum at , so the function is decreasing on .  After , the graph rises again, so the function is increasing on .  Combining the two increasing intervals gives:    Note that the endpoints of the intervals are not included because the function is neither increasing nor decreasing at those points. We always use open intervals, parenthesis, when describing these intervals.   "
 },
 {
   "id": "ex-increasing-table",
   "level": "2",
   "url": "sec-increasing-and-decreasing.html#ex-increasing-table",
   "type": "Example",
-  "number": "1.4.8",
+  "number": "1.4.15",
   "title": "An Increasing Function.",
   "body": " An Increasing Function    Website Subscribers   Week 1 2 3 4  Subscribers 120 145 171 198    Is the function increasing or decreasing?    As the inputs increase from week 1 to week 4, every output increases. Therefore, the function is increasing.   "
 },
@@ -644,7 +689,7 @@ var ptx_lunr_docs = [
   "level": "2",
   "url": "sec-increasing-and-decreasing.html#ex-decreasing-table",
   "type": "Example",
-  "number": "1.4.10",
+  "number": "1.4.17",
   "title": "A Decreasing Function.",
   "body": " A Decreasing Function    Fuel Remaining   Hours Driven 0 2 4 6  Gallons Remaining 14 11 8 5    Is the function increasing or decreasing?    As the inputs increase, the outputs continually decrease. Therefore, the function is decreasing.   "
 },
@@ -653,9 +698,54 @@ var ptx_lunr_docs = [
   "level": "2",
   "url": "sec-increasing-and-decreasing.html#ex-neither-table",
   "type": "Example",
-  "number": "1.4.12",
+  "number": "1.4.19",
   "title": "Neither Increasing nor Decreasing.",
   "body": " Neither Increasing nor Decreasing    Output Values   x 1 2 3 4  f(x) 5 9 7 10    Is the function increasing or decreasing?    The outputs increase, then decrease, then increase again. The function is neither increasing nor decreasing on its entire domain.   "
+},
+{
+  "id": "ex-increasing-table-jumbled",
+  "level": "2",
+  "url": "sec-increasing-and-decreasing.html#ex-increasing-table-jumbled",
+  "type": "Example",
+  "number": "1.4.21",
+  "title": "An Increasing Function with Jumbled Inputs.",
+  "body": " An Increasing Function with Jumbled Inputs    Website Subscribers    Week  3  1  4  2    Subscribers  171  120  198  145     Is the function increasing or decreasing?    First, arrange the inputs in increasing order.   Website Subscribers in Order    Week  1  2  3  4    Subscribers  120  145  171  198     As the inputs increase from week 1 to week 4, every output increases. Therefore, the function is increasing.   "
+},
+{
+  "id": "Increasing-Decreasing-exercise1",
+  "level": "2",
+  "url": "sec-increasing-and-decreasing.html#Increasing-Decreasing-exercise1",
+  "type": "Checkpoint",
+  "number": "1.4.24",
+  "title": "",
+  "body": "  The graph of the function is shown below. On what interval or intervals is increasing?     Graph of Quadratic Function   f(x)=-(x-1)^2+2                         "
+},
+{
+  "id": "Increasing-Decreasing-exercise2",
+  "level": "2",
+  "url": "sec-increasing-and-decreasing.html#Increasing-Decreasing-exercise2",
+  "type": "Checkpoint",
+  "number": "1.4.26",
+  "title": "",
+  "body": "  The graph of the function is shown below. On what interval or intervals is decreasing?     Graph of Quadratic Function   f(x)=-(x-1)^2+2                         "
+},
+{
+  "id": "Increasing-Decreasing-exercise3",
+  "level": "2",
+  "url": "sec-increasing-and-decreasing.html#Increasing-Decreasing-exercise3",
+  "type": "Checkpoint",
+  "number": "1.4.28",
+  "title": "",
+  "body": "  The graph of the function is shown below. On what interval or intervals is increasing?     Graph of Cubic Function   f(x)=.5*((1\/3)*x^3-4*x)                         "
+},
+{
+  "id": "Increasing-Decreasing-exercise4",
+  "level": "2",
+  "url": "sec-increasing-and-decreasing.html#Increasing-Decreasing-exercise4",
+  "type": "Checkpoint",
+  "number": "1.4.30",
+  "title": "",
+  "body": "  The graph of the function is shown below. On what interval or intervals is decreasing?     Graph of Cubic Function   f(x)=.5*((1\/3)*x^3-4*x)                         "
 },
 {
   "id": "Slope",
@@ -664,7 +754,7 @@ var ptx_lunr_docs = [
   "type": "Section",
   "number": "2.1",
   "title": "Slope",
-  "body": " Slope  In this section, we will learn how to calculate and interpret the slope between two points. We will also define a linear function using our understanding of slope.    The Slope , , between two points is determined by the change in output divided by the change in input between the two points. For points and , the slope is given by the formula:     The above equation is showing that the order in which we subtract the y-values and x-values does not matter. However, make sure that if you start with in the numerator, then you also start with in the denominator, and similaryly, if you start with in the numerator, then you also start with in the denominator.  We also refer to the slope as the \"rise over run\" or the \"change in y over change in x\".    Slope between Two Points  What is the slope between the points and ?   We first decide which point will be and which point will be . This choice is up to you, and is the reason behind the order not mattering as shown in .  Let's choose to be and to be . Then we can substitute into the formula for slope:   We could also have used the other order and get the same value in the end:   So, the slope between the points and is .     Slope between Two Points (Function Notation)  Let and . What is the slope between the points and ?   First, we need to find the coordinates of the two points. We can do this by substituting into the functions: and So, the two points are and .  Now we can use the formula for slope to find the slope between these two points:      Slope between Two Points (Rise over Run)  What is the slope between the points and ?   Graph of the two points    Slope of a line segment between two points on a graph   x1=1  x2=4  y1=1  y2=5  p=(x1,y1)  q=(x2,y2)  r=(x2,y1)        \\text{Change in } x    \\text{\"Run\"}    \\text{Change in } y    \\text{\"Rise\"}    (1,1)    (4,5)               You can find the slope just as we did in example by substituting into the formula for slope. However, let's use the alternative definition for this example. Namely, let's find the change in and the change in from the graph.  To do this, pick a point to start with. I'll choose . Then, to get to I must go up 4 units (the change in ) and right units (the change in ). Note that going up or to the right is positive, while going down or to the left is negative. So, the change in is and the change in is . Therefore, the slope is:       A function is called a Linear Function if the slope is constant. In other words, a function is linear if the slope between any two points is the same.       Preview 2.1   Read the section above and watch the video for review, then complete the following exercises for Preview 2.1.    slope1   Determine the slope of the line between the points and .                                   slope2   Determine the slope of the line between the points and .                                   slope3   Sort the following functions into their correct categories.    Recall that a function is Linear if the slope is constant for each pair of points. If you ever find a pair with a different slope, then it is not linear.     Linear       Not Linear         "
+  "body": " Slope  In this section, we will learn how to calculate and interpret the slope between two points. We will also define a linear function using our understanding of slope.    The Slope , , between two points is determined by the change in output divided by the change in input between the two points. For points and , the slope is given by the formula:     The above equation is showing that which point you choose as and which point you choose as does not matter. However, make sure that if you start with the point in the numerator, then you also start with in the denominator, and similaryly, if you start with in the numerator, then you also start with in the denominator.   We also refer to the slope as the rise over run or the change in over change in .     Slope between Two Points  What is the slope between the points and ?   We first decide which point will be and which point will be . This choice is up to you, and is the reason behind the order not mattering as shown in .  Let's choose to be and to be . Then we can substitute into the formula for slope:   We could also have used the other order and get the same value in the end:   So, the slope between the points and is .     Slope between Two Points (Function Notation)  Let and . What is the slope between the points and ?   First, we need to find the coordinates of the two points. We can do this by substituting into the functions: and So, the two points are and .  Now we can use the formula for slope to find the slope between these two points:      Slope between Two Points (Rise over Run)  What is the slope between the points and ?   Graph of the two points    Slope of a line segment between two points on a graph   x1=1  x2=4  y1=1  y2=5  p=(x1,y1)  q=(x2,y2)  r=(x2,y1)        \\text{Change in } x    \\text{\"Run\"}    \\text{Change in } y    \\text{\"Rise\"}    (1,1)    (4,5)               You can find the slope just as we did in example by substituting into the formula for slope. However, let's use the alternative definition for this example. Namely, let's find the change in and the change in from the graph.  To do this, pick a point to start with. I'll choose . Then, to get to I must go up 4 units (the change in ) and right units (the change in ). Note that going up or to the right is positive, while going down or to the left is negative. So, the change in is and the change in is . Therefore, the slope is:       A function is called a Linear Function if the slope is constant. In other words, a function is linear if the slope between any two points is the same.     Video Lesson     Graded Exercises   slope1   Determine the slope of the line between the points and . Give your answer as a reduced fraction.                                   slope2   Does the following table represent a linear function? Why or why not?     x  -4  0  1  3  7    y  8  -5  3  8  4         Yes, the average rate of change is       Yes, the average rate of change is       No, the average rate of change is not the same between all pairs of consecutive points.      No, the change between the output values is not constant.        The table below represents a linear function. What is the missing output value?                                      The missing output value is .        Correct! Because the function is linear, it has a constant rate of change. The missing output is .       First, find the rate of change using the two known points and .   From to , the input increases by . Therefore, the output increases by   Starting with , we obtain   Therefore, the missing output value is .     slope3   Which of the following functions are linear? Sort the functions into their correct categories.    Look back at the ways we write linear functions. See if you can rewrite the functions to match one of those forms.     Linear       Not Linear         slope4   Which of the following scenarios are linear? Sort the scenarios into their correct categories.    Recall that a function is Linear if the slope is constant for each pair of points. Does the scenario describe a situation where the slope is constant?     Linear  A new box of cereal has ounces and you eat ounces each day.  The number of students visiting the MMZ for tutoring increase by students per week.    Not Linear  There are inches of snow after a blizzard and it melts at a rate of per day.  The population of Bald Eagles in Omaha triples every years.      "
 },
 {
   "id": "SlopeDefinition",
@@ -676,11 +766,20 @@ var ptx_lunr_docs = [
   "body": "  The Slope , , between two points is determined by the change in output divided by the change in input between the two points. For points and , the slope is given by the formula:    "
 },
 {
+  "id": "Slope-5",
+  "level": "2",
+  "url": "Slope.html#Slope-5",
+  "type": "Remark",
+  "number": "2.1.2",
+  "title": "",
+  "body": " We also refer to the slope as the rise over run or the change in over change in .   "
+},
+{
   "id": "example-slope-two-points",
   "level": "2",
   "url": "Slope.html#example-slope-two-points",
   "type": "Example",
-  "number": "2.1.2",
+  "number": "2.1.3",
   "title": "Slope between Two Points.",
   "body": " Slope between Two Points  What is the slope between the points and ?   We first decide which point will be and which point will be . This choice is up to you, and is the reason behind the order not mattering as shown in .  Let's choose to be and to be . Then we can substitute into the formula for slope:   We could also have used the other order and get the same value in the end:   So, the slope between the points and is .   "
 },
@@ -689,7 +788,7 @@ var ptx_lunr_docs = [
   "level": "2",
   "url": "Slope.html#example-slope-function-notation",
   "type": "Example",
-  "number": "2.1.3",
+  "number": "2.1.4",
   "title": "Slope between Two Points (Function Notation).",
   "body": " Slope between Two Points (Function Notation)  Let and . What is the slope between the points and ?   First, we need to find the coordinates of the two points. We can do this by substituting into the functions: and So, the two points are and .  Now we can use the formula for slope to find the slope between these two points:    "
 },
@@ -698,7 +797,7 @@ var ptx_lunr_docs = [
   "level": "2",
   "url": "Slope.html#example-slope-rise-run",
   "type": "Example",
-  "number": "2.1.4",
+  "number": "2.1.5",
   "title": "Slope between Two Points (Rise over Run).",
   "body": " Slope between Two Points (Rise over Run)  What is the slope between the points and ?   Graph of the two points    Slope of a line segment between two points on a graph   x1=1  x2=4  y1=1  y2=5  p=(x1,y1)  q=(x2,y2)  r=(x2,y1)        \\text{Change in } x    \\text{\"Run\"}    \\text{Change in } y    \\text{\"Rise\"}    (1,1)    (4,5)               You can find the slope just as we did in example by substituting into the formula for slope. However, let's use the alternative definition for this example. Namely, let's find the change in and the change in from the graph.  To do this, pick a point to start with. I'll choose . Then, to get to I must go up 4 units (the change in ) and right units (the change in ). Note that going up or to the right is positive, while going down or to the left is negative. So, the change in is and the change in is . Therefore, the slope is:    "
 },
@@ -707,7 +806,7 @@ var ptx_lunr_docs = [
   "level": "2",
   "url": "Slope.html#LinearDefinition",
   "type": "Definition",
-  "number": "2.1.6",
+  "number": "2.1.7",
   "title": "",
   "body": "  A function is called a Linear Function if the slope is constant. In other words, a function is linear if the slope between any two points is the same.   "
 },
@@ -715,28 +814,46 @@ var ptx_lunr_docs = [
   "id": "slope-exercise1",
   "level": "2",
   "url": "Slope.html#slope-exercise1",
-  "type": "Exercise",
-  "number": "2.1.1",
+  "type": "Checkpoint",
+  "number": "2.1.8",
   "title": "",
-  "body": " slope1   Determine the slope of the line between the points and .                                 "
+  "body": " slope1   Determine the slope of the line between the points and . Give your answer as a reduced fraction.                                 "
 },
 {
   "id": "slope-exercise2",
   "level": "2",
   "url": "Slope.html#slope-exercise2",
-  "type": "Exercise",
-  "number": "2.1.2",
+  "type": "Checkpoint",
+  "number": "2.1.9",
   "title": "",
-  "body": " slope2   Determine the slope of the line between the points and .                                 "
+  "body": " slope2   Does the following table represent a linear function? Why or why not?     x  -4  0  1  3  7    y  8  -5  3  8  4         Yes, the average rate of change is       Yes, the average rate of change is       No, the average rate of change is not the same between all pairs of consecutive points.      No, the change between the output values is not constant.     "
 },
 {
   "id": "slope-exercise3",
   "level": "2",
   "url": "Slope.html#slope-exercise3",
-  "type": "Exercise",
-  "number": "2.1.3",
+  "type": "Checkpoint",
+  "number": "2.1.11",
   "title": "",
-  "body": " slope3   Sort the following functions into their correct categories.    Recall that a function is Linear if the slope is constant for each pair of points. If you ever find a pair with a different slope, then it is not linear.     Linear       Not Linear       "
+  "body": "  The table below represents a linear function. What is the missing output value?                                      The missing output value is .        Correct! Because the function is linear, it has a constant rate of change. The missing output is .       First, find the rate of change using the two known points and .   From to , the input increases by . Therefore, the output increases by   Starting with , we obtain   Therefore, the missing output value is .   "
+},
+{
+  "id": "slope-exercise4",
+  "level": "2",
+  "url": "Slope.html#slope-exercise4",
+  "type": "Checkpoint",
+  "number": "2.1.13",
+  "title": "",
+  "body": " slope3   Which of the following functions are linear? Sort the functions into their correct categories.    Look back at the ways we write linear functions. See if you can rewrite the functions to match one of those forms.     Linear       Not Linear       "
+},
+{
+  "id": "slope-exercise5",
+  "level": "2",
+  "url": "Slope.html#slope-exercise5",
+  "type": "Checkpoint",
+  "number": "2.1.14",
+  "title": "",
+  "body": " slope4   Which of the following scenarios are linear? Sort the scenarios into their correct categories.    Recall that a function is Linear if the slope is constant for each pair of points. Does the scenario describe a situation where the slope is constant?     Linear  A new box of cereal has ounces and you eat ounces each day.  The number of students visiting the MMZ for tutoring increase by students per week.    Not Linear  There are inches of snow after a blizzard and it melts at a rate of per day.  The population of Bald Eagles in Omaha triples every years.    "
 },
 {
   "id": "writing-linear-equations",
@@ -977,7 +1094,7 @@ var ptx_lunr_docs = [
   "level": "2",
   "url": "sec-vertical-horizontal-shifts.html#act-desmos-shifts",
   "type": "Activity",
-  "number": "3.2.1",
+  "number": "3.2.11",
   "title": "Compare the Graphs.",
   "body": " Compare the Graphs    Open the Desmos Graphing Calculator.  Enter .  On new lines, enter , , , and .  For each graph, describe the direction and distance of the shift.  Choose one point on the original graph and verify where that point moves under each transformation.    "
 },
@@ -2482,7 +2599,7 @@ var ptx_lunr_docs = [
   "type": "Section",
   "number": "8.2",
   "title": "Introduction to Rational Functions",
-  "body": " Introduction to Rational Functions   Polynomial functions are built from sums, differences, and products of powers of . Rational functions extend this idea by allowing one polynomial to be divided by another. Ratios appear naturally in many applications, including rates, concentrations, densities, and probabilities. In this section, we introduce rational functions through both algebraic definitions and real-world examples.    What Is a Rational Function?   Rational Function  A rational function is a function of the form   where and are polynomial functions and .   The requirement that the denominator is nonzero is important because division by zero is undefined. Every rational function is built from a ratio of polynomials.   Examples and Nonexamples   Determine whether each expression is a rational function.         The first two expressions are rational functions because both the numerator and denominator are polynomials.  The third expression is not a rational function because is not a polynomial term. Polynomial exponents must be nonnegative integers.    This example highlights that the key question is whether both the numerator and denominator are polynomial functions. Simply having a fraction does not automatically make an expression a rational function.    Concentrations as Ratios  Ratios are often used to describe concentrations. For example, a lemonade recipe may be described by the fraction   A larger value of this ratio indicates a more concentrated mixture.   Comparing Two Lemonade Recipes   Recipe A contains 2 cups of lemon juice in 5 total cups of liquid. Recipe B contains 3 cups of lemon juice in 8 total cups of liquid. Which recipe is more concentrated?    Compute each concentration:   Recipe A has the greater concentration of lemon juice.    This example motivates rational functions. Many real-world quantities are naturally expressed as a ratio of two changing quantities.    Building Rational Function Models  Suppose 6 cups of lemon juice are available and additional sugar water is added. The concentration depends on the amount of added water.   Adding Sugar Water   You begin with 6 cups of lemon juice and add cups of sugar water. Write a function describing the concentration of lemon juice.    The amount of lemon juice remains 6 cups. The total liquid becomes cups.  Therefore,      Adding Lemon Juice   You begin with 6 cups of sugar water and add cups of lemon juice. Write a function describing the concentration of lemon juice.    The amount of lemon juice is and the total liquid is .  Thus,     Both functions are rational because they are ratios of polynomial expressions. The inputs are different, but the structure of each model is similar.    Solving a Rational Equation in Context  A rational function model can be used to answer practical questions about concentrations.   Finding a Desired Concentration   Using , how much sugar water must be added so that the concentration is 10%?    A concentration of 10% corresponds to 0.10.   Fifty-four cups of sugar water must be added.    This example illustrates an important use of rational functions. Instead of only evaluating the function, we can solve equations to determine which input produces a desired output.    End Behavior of Rational Functions  As the input becomes very large, a rational function may approach a constant value. This behavior differs from many polynomial functions, whose outputs often grow without bound.   Long-Run Behavior of A(w)   Describe the behavior of as becomes very large.    As more and more sugar water is added, the denominator grows indefinitely while the numerator remains fixed at 6.  Therefore,   The concentration approaches 0%, meaning the lemonade becomes increasingly diluted.     Long-Run Behavior of B(L)   Describe the behavior of as becomes very large.    When large amounts of lemon juice are added, the numerator and denominator become nearly equal.  Therefore,   The concentration approaches 100% lemon juice.        Horizontal Asymptotes\/ Long-Run Behavior   A(x)=6\/(x+6)  B(x)=x\/(x+6)        A(w)=\\frac{6}{w+6}\\to 0    B(L)=\\frac{L}{L+6}\\to 1    (6,\\frac{1}{2})    y=1                These examples introduce an important theme that will continue throughout the chapter: rational functions often level off and approach constant values. Those values are closely related to horizontal asymptotes, which will be studied in later sections.    Rational functions are ratios of polynomial functions and arise naturally in applications involving rates, proportions, and concentrations. By modeling lemonade concentration, we saw how rational functions can be interpreted, evaluated, and solved in context. Unlike many polynomial functions, rational functions frequently approach constant values as inputs become large, leading to their distinctive long-run behavior.   "
+  "body": " Introduction to Rational Functions   Polynomial functions are built from sums, differences, and products of powers of . Rational functions extend this idea by allowing one polynomial to be divided by another. Ratios appear naturally in many applications, including rates, concentrations, densities, and probabilities. In this section, we introduce rational functions through both algebraic definitions and real-world examples.    What Is a Rational Function?   Rational Function  A rational function is a function of the form   where and are polynomial functions and .   The requirement that the denominator is nonzero is important because division by zero is undefined. Every rational function is built from a ratio of polynomials.   Examples and Nonexamples   Determine whether each expression is a rational function.         The first two expressions are rational functions because both the numerator and denominator are polynomials.  The third expression is not a rational function because is not a polynomial term. Polynomial exponents must be nonnegative integers.    This example highlights that the key question is whether both the numerator and denominator are polynomial functions. Simply having a fraction does not automatically make an expression a rational function.    Concentrations as Ratios  Ratios are often used to describe concentrations. For example, a lemonade recipe may be described by the fraction   A larger value of this ratio indicates a more concentrated mixture.   Comparing Two Lemonade Recipes   Recipe A contains 2 cups of lemon juice in 5 total cups of liquid. Recipe B contains 3 cups of lemon juice in 8 total cups of liquid. Which recipe is more concentrated?    Compute each concentration:   Recipe A has the greater concentration of lemon juice.    This example motivates rational functions. Many real-world quantities are naturally expressed as a ratio of two changing quantities.    Building Rational Function Models  Suppose 6 cups of lemon juice are available and additional sugar water is added. The concentration depends on the amount of added water.   Adding Sugar Water   You begin with 6 cups of lemon juice and add cups of sugar water. Write a function describing the concentration of lemon juice.    The amount of lemon juice remains 6 cups. The total liquid becomes cups.  Therefore,      Adding Lemon Juice   You begin with 6 cups of sugar water and add cups of lemon juice. Write a function describing the concentration of lemon juice.    The amount of lemon juice is and the total liquid is .  Thus,     Both functions are rational because they are ratios of polynomial expressions. The inputs are different, but the structure of each model is similar.    Solving a Rational Equation in Context  A rational function model can be used to answer practical questions about concentrations.   Finding a Desired Concentration   Using , how much sugar water must be added so that the concentration is 10%?    A concentration of 10% corresponds to 0.10.   Fifty-four cups of sugar water must be added.    This example illustrates an important use of rational functions. Instead of only evaluating the function, we can solve equations to determine which input produces a desired output.    End Behavior of Rational Functions  As the input becomes very large, a rational function may approach a constant value. This behavior differs from many polynomial functions, whose outputs often grow without bound.   Long-Run Behavior of A(w)   Describe the behavior of as becomes very large.    As more and more sugar water is added, the denominator grows indefinitely while the numerator remains fixed at 6.  Therefore,   The concentration approaches 0%, meaning the lemonade becomes increasingly diluted.     Long-Run Behavior of B(L)   Describe the behavior of as becomes very large.    When large amounts of lemon juice are added, the numerator and denominator become nearly equal.  Therefore,   The concentration approaches 100% lemon juice.     These examples introduce an important theme that will continue throughout the chapter: rational functions often level off and approach constant values. Those values are closely related to horizontal asymptotes, which will be studied in later sections.    Rational functions are ratios of polynomial functions and arise naturally in applications involving rates, proportions, and concentrations. By modeling lemonade concentration, we saw how rational functions can be interpreted, evaluated, and solved in context. Unlike many polynomial functions, rational functions frequently approach constant values as inputs become large, leading to their distinctive long-run behavior.   "
 },
 {
   "id": "def-rational-function2",
@@ -2555,15 +2672,6 @@ var ptx_lunr_docs = [
   "number": "8.2.8",
   "title": "Long-Run Behavior of B(L).",
   "body": " Long-Run Behavior of B(L)   Describe the behavior of as becomes very large.    When large amounts of lemon juice are added, the numerator and denominator become nearly equal.  Therefore,   The concentration approaches 100% lemon juice.   "
-},
-{
-  "id": "Horiz-Asymp-figure",
-  "level": "2",
-  "url": "sec-introduction-to-rational-functions.html#Horiz-Asymp-figure",
-  "type": "Figure",
-  "number": "8.2.9",
-  "title": "",
-  "body": "   Horizontal Asymptotes\/ Long-Run Behavior   A(x)=6\/(x+6)  B(x)=x\/(x+6)        A(w)=\\frac{6}{w+6}\\to 0    B(L)=\\frac{L}{L+6}\\to 1    (6,\\frac{1}{2})    y=1               "
 },
 {
   "id": "sec-rational-long-run-behavior",
@@ -2653,7 +2761,7 @@ var ptx_lunr_docs = [
   "type": "Section",
   "number": "8.4",
   "title": "Short-Run Behavior of Rational Functions",
-  "body": "Short-Run Behavior of Rational Functions Short-run behavior focuses on excluded input values, vertical asymptotes, x-intercepts, and holes. Excluded Input Values A rational function is undefined when its denominator equals zero. Vertical Asymptotes Excluded input values that remain in the denominator after simplification produce vertical asymptotes. x-Intercepts x-intercepts occur where the numerator equals zero and the denominator is nonzero. Holes Common factors that cancel create removable discontinuities called holes. Rational functions are analyzed through excluded values, asymptotes, intercepts, and holes. "
+  "body": " Short-Run Behavior of Rational Functions  Short-run behavior focuses on excluded input values, vertical asymptotes, x-intercepts, and holes.   Excluded Input Values  A rational function is undefined when its denominator equals zero.    Vertical Asymptotes  Excluded input values that remain in the denominator after simplification produce vertical asymptotes.    x-Intercepts  x-intercepts occur where the numerator equals zero and the denominator is nonzero.    Holes  Common factors that cancel create removable discontinuities called holes.    Rational functions are analyzed through excluded values, asymptotes, intercepts, and holes.   "
 },
 {
   "id": "sec-writing-rational-equations",

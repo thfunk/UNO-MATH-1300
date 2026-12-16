@@ -1,0 +1,140 @@
+<svg xmlns="http://www.w3.org/2000/svg" id="increasing-decreasing-exercise2-prefigure-figure" width="310" height="310" viewBox="0 0 310 310">
+  <defs>
+    <clipPath id="increasing-decreasing-exercise2-prefigure-__clipPath-0">
+      <rect x="5.0" y="5.0" width="300.0" height="300.0"/>
+    </clipPath>
+    <clipPath id="increasing-decreasing-exercise2-prefigure-__clipPath-1">
+      <rect x="5.0" y="5.0" width="300.0" height="300.0"/>
+    </clipPath>
+    <marker id="increasing-decreasing-exercise2-prefigure-arrow-head-end-2_None_24_60-blue" markerWidth="9.0" markerHeight="8.0" markerUnits="userSpaceOnUse" orient="auto" refX="6.5" refY="4.0">
+      <path d="M 9.0 4.0L 0.0 8.0L 1.7 5.0L 1.7 3.0L 0.0 0.0Z" fill="blue" stroke="none"/>
+    </marker>
+    <marker id="increasing-decreasing-exercise2-prefigure-arrow-head-end-2_None_24_60-blue-outline" markerWidth="13.0" markerHeight="12.0" markerUnits="userSpaceOnUse" orient="auto" refX="8.5" refY="6.0">
+      <path d="M 11.8 7.8 L 2.8 11.8 A 2 2 0 0 1 0.0 10.0 L 0.0 2.0 A 2 2 0 0 1 2.8 0.2 L 11.8 4.2 A 2 2 0 0 1 11.8 7.8 Z" fill="white" stroke="none"/>
+    </marker>
+    <marker id="increasing-decreasing-exercise2-prefigure-arrow-head-start-2_None_24_60-blue" markerWidth="9.0" markerHeight="8.0" markerUnits="userSpaceOnUse" orient="auto" refX="2.5" refY="4.0">
+      <g transform="rotate(180, 4.5, 4.0)">
+        <path d="M 9.0 4.0L 0.0 8.0L 1.7 5.0L 1.7 3.0L 0.0 0.0Z" fill="blue" stroke="none"/>
+      </g>
+    </marker>
+    <marker id="increasing-decreasing-exercise2-prefigure-arrow-head-start-2_None_24_60-blue-outline" markerWidth="13.0" markerHeight="12.0" markerUnits="userSpaceOnUse" orient="auto" refX="4.5" refY="6.0">
+      <g transform="rotate(180, 6.5, 6.0)">
+        <path d="M 11.8 7.8 L 2.8 11.8 A 2 2 0 0 1 0.0 10.0 L 0.0 2.0 A 2 2 0 0 1 2.8 0.2 L 11.8 4.2 A 2 2 0 0 1 11.8 7.8 Z" fill="white" stroke="none"/>
+      </g>
+    </marker>
+  </defs>
+  <g id="increasing-decreasing-exercise2-prefigure-grid-axes">
+    <g id="increasing-decreasing-exercise2-prefigure-grid" stroke="#ccc" stroke-width="1">
+      <line x1="5.0" y1="305.0" x2="5.0" y2="5.0"/>
+      <line x1="55.0" y1="305.0" x2="55.0" y2="5.0"/>
+      <line x1="105.0" y1="305.0" x2="105.0" y2="5.0"/>
+      <line x1="155.0" y1="305.0" x2="155.0" y2="5.0"/>
+      <line x1="205.0" y1="305.0" x2="205.0" y2="5.0"/>
+      <line x1="255.0" y1="305.0" x2="255.0" y2="5.0"/>
+      <line x1="305.0" y1="305.0" x2="305.0" y2="5.0"/>
+      <line x1="5.0" y1="305.0" x2="305.0" y2="305.0"/>
+      <line x1="5.0" y1="267.5" x2="305.0" y2="267.5"/>
+      <line x1="5.0" y1="230.0" x2="305.0" y2="230.0"/>
+      <line x1="5.0" y1="192.5" x2="305.0" y2="192.5"/>
+      <line x1="5.0" y1="155.0" x2="305.0" y2="155.0"/>
+      <line x1="5.0" y1="117.5" x2="305.0" y2="117.5"/>
+      <line x1="5.0" y1="80.0" x2="305.0" y2="80.0"/>
+      <line x1="5.0" y1="42.5" x2="305.0" y2="42.5"/>
+      <line x1="5.0" y1="5.0" x2="305.0" y2="5.0"/>
+    </g>
+    <g id="increasing-decreasing-exercise2-prefigure-axes" stroke="black" stroke-width="2">
+      <line id="increasing-decreasing-exercise2-prefigure-__line-16" x1="5.0" y1="155.0" x2="305.0" y2="155.0" stroke="black" stroke-width="2"/>
+      <g>
+        <line id="increasing-decreasing-exercise2-prefigure-__line-17" x1="205.0" y1="158.0" x2="205.0" y2="152.0"/>
+      </g>
+      <line id="increasing-decreasing-exercise2-prefigure-__line-18" x1="105.0" y1="305.0" x2="105.0" y2="5.0" stroke="black" stroke-width="2"/>
+      <g>
+        <line id="increasing-decreasing-exercise2-prefigure-__line-19" x1="102.0" y1="230.0" x2="108.0" y2="230.0"/>
+        <line id="increasing-decreasing-exercise2-prefigure-__line-20" x1="102.0" y1="80.0" x2="108.0" y2="80.0"/>
+      </g>
+    </g>
+    <g id="increasing-decreasing-exercise2-prefigure-__label-0" transform="translate(301.0,151.0) translate(-10.4,-8.2)">
+      <g id="increasing-decreasing-exercise2-prefigure-__g-0">
+        <svg xmlns:xlink="http://www.w3.org/1999/xlink" style="vertical-align: -0.200px" width="10.352px" height="8.200px" role="img" focusable="false" viewBox="0 -442 572 453" x="0.0" y="0.0">
+          <defs>
+            <path id="increasing-decreasing-exercise2-prefigure-MJX-2-NCM-I-1D465" d="M527 373C527 419 482 442 432 442C389 442 355 419 329 373C308 419 273 442 222 442C173 442 133 419 101 374C74 335 60 306 60 287C60 278 65 273 75 273C84 273 90 278 92 287C111 345 153 413 220 413C253 413 269 392 269 351C269 330 251 252 216 118C199 51 169 18 126 18C112 18 99 21 88 26C114 36 127 54 127 80C127 106 114 119 87 119C54 119 29 91 29 58C29 12 76-11 125-11C167-11 201 12 228 58C247 12 283-11 335-11C383-11 423 12 455 57C482 96 496 125 496 144C496 153 491 158 481 158C472 158 467 153 464 144C447 87 402 18 337 18C304 18 287 38 287 79C287 92 292 120 303 165L337 300C356 375 387 413 431 413C445 413 458 410 469 405C442 396 429 378 429 351C429 325 443 312 470 312C502 312 527 341 527 373Z"/>
+          </defs>
+          <g stroke="currentColor" fill="currentColor" stroke-width="0" transform="scale(1,-1)">
+            <g data-mml-node="math">
+              <g data-mml-node="mi" data-semantic-type="identifier" data-semantic-role="latinletter" data-semantic-font="italic" data-semantic-annotation="clearspeak:simple;nemeth:number;depth:1" data-semantic-id="0" data-semantic-attributes="latex:x" data-semantic-speech="x">
+                <use data-c="1D465" xlink:href="#increasing-decreasing-exercise2-prefigure-MJX-2-NCM-I-1D465"/>
+              </g>
+            </g>
+          </g>
+        </svg>
+      </g>
+    </g>
+    <g id="increasing-decreasing-exercise2-prefigure-__label-1" transform="translate(109.0,9.0) translate(0.0,-0.0)">
+      <g id="increasing-decreasing-exercise2-prefigure-__g-1">
+        <svg xmlns:xlink="http://www.w3.org/1999/xlink" style="vertical-align: -3.712px" width="8.872px" height="11.712px" role="img" focusable="false" viewBox="0 -442 490 647" x="0.0" y="0.0">
+          <defs>
+            <path id="increasing-decreasing-exercise2-prefigure-MJX-3-NCM-I-1D466" d="M163 442C118 442 83 417 58 367C39 328 29 301 29 286C29 277 34 272 45 272C59 272 60 278 64 293C87 372 119 412 160 412C173 412 180 403 180 385C180 369 175 346 164 317C126 214 107 145 107 108C107 32 154-13 231-13C264-13 295-1 323 23C288-109 233-175 158-175C124-175 101-164 89-142C129-140 149-121 149-85C149-60 136-47 109-47C72-47 50-78 50-115C50-170 100-205 158-205C273-205 367-99 392-1L486 377C489 388 490 396 490 401C490 421 479 431 458 431C442 431 429 423 420 408C414 387 409 369 406 354L342 97C332 61 279 16 234 16C196 16 177 41 177 92C177 134 194 198 227 284C240 319 247 343 247 357C247 406 212 442 163 442Z"/>
+          </defs>
+          <g stroke="currentColor" fill="currentColor" stroke-width="0" transform="scale(1,-1)">
+            <g data-mml-node="math">
+              <g data-mml-node="mi" data-semantic-type="identifier" data-semantic-role="latinletter" data-semantic-font="italic" data-semantic-annotation="clearspeak:simple;nemeth:number;depth:1" data-semantic-id="0" data-semantic-attributes="latex:y" data-semantic-speech="y">
+                <use data-c="1D466" xlink:href="#increasing-decreasing-exercise2-prefigure-MJX-3-NCM-I-1D466"/>
+              </g>
+            </g>
+          </g>
+        </svg>
+      </g>
+    </g>
+    <g id="increasing-decreasing-exercise2-prefigure-__label-2" transform="translate(205.0,166.0) translate(-4.5,-0.0)">
+      <g id="increasing-decreasing-exercise2-prefigure-__g-2">
+        <svg xmlns:xlink="http://www.w3.org/1999/xlink" style="vertical-align: 0.000px" width="9.048px" height="12.056px" role="img" focusable="false" viewBox="0 -666 500 666" x="0.0" y="0.0">
+          <defs>
+            <path id="increasing-decreasing-exercise2-prefigure-MJX-4-NCM-N-32" d="M237 666C186 666 143 648 106 612C69 576 50 534 50 483C50 449 75 424 106 424C136 424 161 450 161 480C161 513 137 536 105 536C102 536 100 536 98 535C117 584 161 627 224 627C306 627 352 556 352 470C352 403 318 331 250 255L62 43C49 28 50 29 50 0L421 0L450 180L417 180C409 129 402 100 396 91C391 86 361 84 306 84L139 84L236 179C304 243 390 312 419 365C439 400 449 435 449 470C449 588 357 666 237 666Z"/>
+          </defs>
+          <g stroke="currentColor" fill="currentColor" stroke-width="0" transform="scale(1,-1)">
+            <g data-mml-node="math">
+              <g data-mml-node="mtext" data-semantic-type="number" data-semantic-role="integer" data-semantic-font="normal" data-semantic-annotation="general:text;clearspeak:simple;nemeth:number;depth:1" data-semantic-id="0" data-semantic-attributes="latex:\text{2}" data-semantic-speech="2">
+                <use data-c="32" xlink:href="#increasing-decreasing-exercise2-prefigure-MJX-4-NCM-N-32"/>
+              </g>
+            </g>
+          </g>
+        </svg>
+      </g>
+    </g>
+    <g id="increasing-decreasing-exercise2-prefigure-__label-3" transform="translate(94.0,230.0) translate(-15.1,-6.0)">
+      <g id="increasing-decreasing-exercise2-prefigure-__g-3">
+        <svg xmlns:xlink="http://www.w3.org/1999/xlink" style="vertical-align: 0.000px" width="15.080px" height="12.056px" role="img" focusable="false" viewBox="0 -666 833 666" x="0.0" y="0.0">
+          <defs>
+            <path id="increasing-decreasing-exercise2-prefigure-MJX-5-NCM-N-2D" d="M11 187L276 187L276 245L11 245Z"/>
+            <path id="increasing-decreasing-exercise2-prefigure-MJX-5-NCM-N-32" d="M237 666C186 666 143 648 106 612C69 576 50 534 50 483C50 449 75 424 106 424C136 424 161 450 161 480C161 513 137 536 105 536C102 536 100 536 98 535C117 584 161 627 224 627C306 627 352 556 352 470C352 403 318 331 250 255L62 43C49 28 50 29 50 0L421 0L450 180L417 180C409 129 402 100 396 91C391 86 361 84 306 84L139 84L236 179C304 243 390 312 419 365C439 400 449 435 449 470C449 588 357 666 237 666Z"/>
+          </defs>
+          <g stroke="currentColor" fill="currentColor" stroke-width="0" transform="scale(1,-1)">
+            <g data-mml-node="math">
+              <g data-mml-node="mtext" data-semantic-type="text" data-semantic-role="unknown" data-semantic-font="normal" data-semantic-annotation="clearspeak:unit;nemeth:number;depth:1" data-semantic-id="0" data-semantic-attributes="latex:\text{-2}" data-semantic-speech="minus 2">
+                <use data-c="2D" xlink:href="#increasing-decreasing-exercise2-prefigure-MJX-5-NCM-N-2D"/>
+                <use data-c="32" xlink:href="#increasing-decreasing-exercise2-prefigure-MJX-5-NCM-N-32" transform="translate(333,0)"/>
+              </g>
+            </g>
+          </g>
+        </svg>
+      </g>
+    </g>
+    <g id="increasing-decreasing-exercise2-prefigure-__label-4" transform="translate(94.0,80.0) translate(-9.0,-6.0)">
+      <g id="increasing-decreasing-exercise2-prefigure-__g-4">
+        <svg xmlns:xlink="http://www.w3.org/1999/xlink" style="vertical-align: 0.000px" width="9.048px" height="12.056px" role="img" focusable="false" viewBox="0 -666 500 666" x="0.0" y="0.0">
+          <defs>
+            <path id="increasing-decreasing-exercise2-prefigure-MJX-6-NCM-N-32" d="M237 666C186 666 143 648 106 612C69 576 50 534 50 483C50 449 75 424 106 424C136 424 161 450 161 480C161 513 137 536 105 536C102 536 100 536 98 535C117 584 161 627 224 627C306 627 352 556 352 470C352 403 318 331 250 255L62 43C49 28 50 29 50 0L421 0L450 180L417 180C409 129 402 100 396 91C391 86 361 84 306 84L139 84L236 179C304 243 390 312 419 365C439 400 449 435 449 470C449 588 357 666 237 666Z"/>
+          </defs>
+          <g stroke="currentColor" fill="currentColor" stroke-width="0" transform="scale(1,-1)">
+            <g data-mml-node="math">
+              <g data-mml-node="mtext" data-semantic-type="number" data-semantic-role="integer" data-semantic-font="normal" data-semantic-annotation="general:text;clearspeak:simple;nemeth:number;depth:1" data-semantic-id="0" data-semantic-attributes="latex:\text{2}" data-semantic-speech="2">
+                <use data-c="32" xlink:href="#increasing-decreasing-exercise2-prefigure-MJX-6-NCM-N-32"/>
+              </g>
+            </g>
+          </g>
+        </svg>
+      </g>
+    </g>
+  </g>
+  <path id="increasing-decreasing-exercise2-prefigure-graph" stroke="blue" stroke-width="2" fill="none" marker-end="url(#increasing-decreasing-exercise2-prefigure-arrow-head-end-2_None_24_60-blue)" marker-start="url(#increasing-decreasing-exercise2-prefigure-arrow-head-start-2_None_24_60-blue)" d="M 5.5 415.1 L 8.5 401.8 L 11.5 388.8 L 14.5 376.1 L 17.5 363.6 L 20.5 351.4 L 23.5 339.5 L 26.5 327.9 L 29.4 316.5 L 32.4 305.3 L 35.4 294.5 L 38.4 283.9 L 41.4 273.6 L 44.4 263.5 L 47.4 253.7 L 50.4 244.2 L 53.4 235.0 L 56.4 226.0 L 59.3 217.3 L 62.3 208.8 L 65.3 200.6 L 68.3 192.7 L 71.3 185.1 L 74.3 177.7 L 77.3 170.6 L 80.3 163.8 L 83.3 157.2 L 86.2 150.9 L 89.2 144.9 L 92.2 139.1 L 95.2 133.6 L 98.2 128.4 L 101.2 123.4 L 104.2 118.7 L 107.2 114.3 L 110.2 110.2 L 113.1 106.3 L 116.1 102.7 L 119.1 99.3 L 122.1 96.2 L 125.1 93.4 L 128.1 90.9 L 131.1 88.6 L 134.1 86.6 L 137.1 84.8 L 140.1 83.4 L 143.0 82.1 L 146.0 81.2 L 149.0 80.5 L 152.0 80.1 L 155.0 80.0 L 158.0 80.1 L 161.0 80.5 L 164.0 81.2 L 167.0 82.1 L 169.9 83.4 L 172.9 84.8 L 175.9 86.6 L 178.9 88.6 L 181.9 90.9 L 184.9 93.4 L 187.9 96.2 L 190.9 99.3 L 193.9 102.7 L 196.9 106.3 L 199.8 110.2 L 202.8 114.3 L 205.8 118.7 L 208.8 123.4 L 211.8 128.4 L 214.8 133.6 L 217.8 139.1 L 220.8 144.9 L 223.8 150.9 L 226.7 157.2 L 229.7 163.8 L 232.7 170.6 L 235.7 177.7 L 238.7 185.1 L 241.7 192.7 L 244.7 200.6 L 247.7 208.8 L 250.7 217.3 L 253.6 226.0 L 256.6 235.0 L 259.6 244.2 L 262.6 253.7 L 265.6 263.5 L 268.6 273.6 L 271.6 283.9 L 274.6 294.5 L 277.6 305.3 L 280.6 316.5 L 283.5 327.9 L 286.5 339.5 L 289.5 351.4 L 292.5 363.6 L 295.5 376.1 L 298.5 388.8 L 301.5 401.8 L 304.5 415.1" clip-path="url(#increasing-decreasing-exercise2-prefigure-__clipPath-1)"/>
+</svg>
